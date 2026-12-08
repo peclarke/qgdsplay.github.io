@@ -4,9 +4,6 @@ import "@qld-gov-au/qgds-web-components";
 const Video = () => {
   return (
     <section className="valign">
-      <Alert variant="filled" severity="error">
-        Another component that isn't exported. Doesn't work, no video appears!
-      </Alert>
       <h3>Video</h3>
       <qgds-video
         aspect-ratio="16x9"
