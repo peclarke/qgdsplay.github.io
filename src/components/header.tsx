@@ -23,7 +23,6 @@ const Header = () => {
           slot="search"
           placeholder="Search this site"
         ></qgds-search-input>
-
       </qgds-header>
     </section>
   );

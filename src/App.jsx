@@ -43,7 +43,8 @@ const App = () => {
   const componentNames = Object.keys(comps);
   const navigate = (step) => {
     const currentIndex = componentNames.indexOf(selected);
-    const nextIndex = (currentIndex + step + componentNames.length) % componentNames.length;
+    const nextIndex =
+      (currentIndex + step + componentNames.length) % componentNames.length;
     setSelected(componentNames[nextIndex]);
   };
 
@@ -80,16 +81,14 @@ const App = () => {
             loading-label="Loading..."
             style={{ marginLeft: "1rem", marginRight: "1rem" }}
             onClick={() => navigate(1)}
-          >
-          </qgds-button>
-                    <qgds-button
+          ></qgds-button>
+          <qgds-button
             type="button"
             label="Previous"
             variant="secondary"
             loading-label="Loading..."
             onClick={() => navigate(-1)}
-          >
-          </qgds-button>
+          ></qgds-button>
         </div>
       </header>
 
