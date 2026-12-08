@@ -12,7 +12,7 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-    open-pull-requests-limit: 1
+    open-pull-requests-limit: 5
     allow:
       - dependency-name: "@qld-gov-au/qgds-web-components"
     labels:
