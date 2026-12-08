@@ -1,12 +1,8 @@
-import Alert from "@mui/material/Alert";
 import "@qld-gov-au/qgds-web-components";
 
 const Logo = () => {
   return (
     <section>
-      <Alert variant="filled" severity="error">
-        Another component that isn't exported. Doesn't work
-      </Alert>
       <h3>Logo</h3>
       {/* <!-- Delivering lockup (Masterbrand only) --> */}
       <qgds-logo
